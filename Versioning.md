@@ -20,7 +20,7 @@ LC version [b'LC01.00']
 The below table lists version combinations seen in the wild:
 
 Model | Outguard main | Outguard boot monitor | Inguard main | Inguard boot | FPGA logic
-----------------------------------------------------------------------------------------
+------+---------------+-----------------------+--------------+--------------+-----------
 2640A | MM02.00       | BM02.08               | PA01.00      | BA00.09      | LC01.00
 2640A | MM92.02       | BM02.08               | PA01.00      | BA00.09      | LC01.00
 2645A | MM02.00       | BM02.08               | FA01.02      | BA00.09      | LC01.00
